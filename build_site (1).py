@@ -7,7 +7,7 @@ import json
 TITLE = "Góc chia sẻ – Áp lực học tập của sinh viên"
 FONT = "Be Vietnam Pro"      # tên font trên fonts.google.com (có hỗ trợ tiếng Việt)
 BG, BLUE, ACCENT, INK = "#F6EFE4", "#DCEFF6", "#F47C5A", "#1F354D"   # be, xanh nhạt, cam nhấn, chữ
-SHEET_URL = ""               # dán link Google Apps Script vào đây nếu muốn gom dữ liệu về Google Sheets
+SHEET_URL = "https://script.google.com/macros/s/AKfycbwbZF_WRJ_dRaRpAKyoCaGukqvxynzsK13xvJBpMNot1CAtkMFQjxKWyidQS-9JOa1bXg/exec"               # dán link Google Apps Script vào đây nếu muốn gom dữ liệu về Google Sheets
 
 # ===== PHẦN 2: NỘI DUNG KHẢO SÁT (thêm/sửa/xóa khảo sát tại đây) =====
 SURVEYS = [
