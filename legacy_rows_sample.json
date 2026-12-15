@@ -1,0 +1,11 @@
+{"_ghi_chu": "Hàng mẫu theo ĐỊNH DẠNG CŨ (9 cột) + hàng lỗi, dùng cho kiểm thử tương thích ngược. Dữ liệu giả.",
+ "rows": [
+  ["Thời gian","Tên","MSSV","Mã nhóm","Tiêu chí","Khóa","Điểm","TB","Góp ý"],
+  ["2026-10-01 08:00:00","Ẩn danh","","A","Nội dung & Phương pháp","Năm 1","[4,5,4]","4.33","ok"],
+  ["2026-10-01T01:00:00.000Z","Minh","","Tổ chức & Thời lượng","","Năm 2","3,3,4","3,33",""],
+  ["2026-10-01 08:10:00","Ẩn danh","","C","Tương tác & Hỗ trợ","Năm 3","[1,2,2]","1.67","cần cải thiện"],
+  ["2026-10-01 08:11:00","Ẩn danh","","D","Kiểm tra & Môi trường","Năm 3","[5,5,5]","6.0","điểm ngoài thang"],
+  ["2026-10-01 08:12:00","Ẩn danh","","Z","Sai mã","Năm 3","[3,3,3]","3.0",""],
+  ["2026-10-01 08:13:00","Ẩn danh","","A","Nội dung & Phương pháp","Năm 3","[3,3,3]","abc",""],
+  ["ngắn","chỉ có vài cột"]
+ ]}

@@ -1,0 +1,8 @@
+{
+  "_ghi_chu": "Danh mục trường/khoa/học kỳ cho form chọn. Sửa file này để thêm đơn vị; trường 'Khác' luôn có. Học phần và giảng viên do sinh viên nhập.",
+  "schools": [
+    {"code": "HUST", "name": "Đại học Bách khoa Hà Nội",
+     "faculties": [{"code": "SOFL", "name": "Viện Sư phạm Kỹ thuật"}]}
+  ],
+  "terms": ["2025-2026 HK1", "2025-2026 HK2", "2026-2027 HK1"]
+}
